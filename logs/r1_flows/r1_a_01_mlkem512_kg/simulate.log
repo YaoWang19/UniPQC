@@ -1,0 +1,126 @@
+Time resolution is 1 ps
+  transfer list: 32 bank, 8 aux, 40 total
+full dataflow bench: 89 instructions, 40 transfers, 17 buffers, 8 SHAKE episodes
+    [pending] t=543000  000 -> 010
+    [pending] t=548000  010 -> 000
+    [pending] t=558000  000 -> 010
+    [pending] t=573000  010 -> 110
+    [pending] t=723000  110 -> 100
+    [pending] t=2333000  100 -> 000
+    [pending] t=2338000  000 -> 010
+    [pending] t=2343000  010 -> 000
+    [pending] t=2353000  000 -> 010
+    [pending] t=2368000  010 -> 110
+    [pending] t=2518000  110 -> 100
+    [pending] t=4123000  100 -> 000
+    [pending] t=4128000  000 -> 010
+    [pending] t=4133000  010 -> 000
+    [pending] t=4143000  000 -> 010
+    [pending] t=4158000  010 -> 110
+    [pending] t=4308000  110 -> 100
+    [pending] t=5913000  100 -> 000
+    [pending] t=5918000  000 -> 010
+    [pending] t=5923000  010 -> 000
+    [pending] t=5933000  000 -> 010
+    [pending] t=5948000  010 -> 110
+    [pending] t=6098000  110 -> 100
+    [pending] t=7708000  100 -> 000
+    [pending] t=7713000  000 -> 010
+    [pending] t=7718000  010 -> 000
+    [pending] t=7728000  000 -> 010
+    [pending] t=7743000  010 -> 110
+    [pending] t=7893000  110 -> 100
+    [pending] t=9348000  100 -> 000
+    [pending] t=9353000  000 -> 010
+    [pending] t=9358000  010 -> 000
+    [pending] t=9368000  000 -> 010
+    [pending] t=9383000  010 -> 110
+    [pending] t=9533000  110 -> 100
+    [pending] t=10988000  100 -> 000
+    [pending] t=10993000  000 -> 010
+    [pending] t=10998000  010 -> 000
+    [pending] t=11008000  000 -> 010
+    [pending] t=11023000  010 -> 110
+    [pending] t=11173000  110 -> 100
+    [pending] t=12628000  100 -> 000
+    [pending] t=12633000  000 -> 010
+    [pending] t=12638000  010 -> 000
+    [pending] t=12648000  000 -> 010
+    [pending] t=12663000  010 -> 110
+    [pending] t=12813000  110 -> 100
+    [pending] t=14268000  100 -> 000
+    [pending] t=15573000  000 -> 001
+    [pending] t=16568000  001 -> 000
+    [pending] t=19168000  000 -> 001
+    [pending] t=20163000  001 -> 000
+    [pending] t=22763000  000 -> 001
+    [pending] t=23758000  001 -> 000
+    [pending] t=26358000  000 -> 001
+    [pending] t=27353000  001 -> 000
+    [pending] t=31248000  000 -> 001
+    [pending] t=31403000  001 -> 000
+    [pending] t=31413000  000 -> 001
+    [pending] t=31568000  001 -> 000
+    [pending] t=31578000  000 -> 001
+    [pending] t=31733000  001 -> 000
+    [pending] t=31743000  000 -> 001
+    [pending] t=31898000  001 -> 000
+    [pending] t=31908000  000 -> 001
+    [pending] t=32063000  001 -> 000
+    [pending] t=32073000  000 -> 001
+    [pending] t=32228000  001 -> 000
+    [pending] t=36123000  000 -> 001
+    [pending] t=36278000  001 -> 000
+    [pending] t=36288000  000 -> 001
+    [pending] t=36443000  001 -> 000
+    [pending] t=36453000  000 -> 001
+    [pending] t=36608000  001 -> 000
+    [pending] t=36618000  000 -> 001
+    [pending] t=36773000  001 -> 000
+    [pending] t=36783000  000 -> 001
+    [pending] t=36938000  001 -> 000
+    [pending] t=36948000  000 -> 001
+    [pending] t=37103000  001 -> 000
+    [pending] t=40998000  000 -> 001
+    [pending] t=41233000  001 -> 000
+    [pending] t=45128000  000 -> 001
+    [pending] t=45363000  001 -> 000
+    [pending] t=49258000  000 -> 001
+    [pending] t=49413000  001 -> 000
+    [pending] t=49423000  000 -> 001
+    [pending] t=49578000  001 -> 000
+    [pending] t=49588000  000 -> 001
+    [pending] t=49743000  001 -> 000
+    [pending] t=49753000  000 -> 001
+    [pending] t=49908000  001 -> 000
+    [pending] t=49918000  000 -> 001
+    [pending] t=50073000  001 -> 000
+    [pending] t=50083000  000 -> 001
+    [pending] t=50238000  001 -> 000
+    [pending] t=54133000  000 -> 001
+    [pending] t=54288000  001 -> 000
+    [pending] t=54298000  000 -> 001
+    [pending] t=54453000  001 -> 000
+    [pending] t=54463000  000 -> 001
+    [pending] t=54618000  001 -> 000
+    [pending] t=54628000  000 -> 001
+    [pending] t=54783000  001 -> 000
+    [pending] t=54793000  000 -> 001
+    [pending] t=54948000  001 -> 000
+    [pending] t=54958000  000 -> 001
+    [pending] t=55113000  001 -> 000
+    [pending] t=59008000  000 -> 001
+    [pending] t=59243000  001 -> 000
+    [pending] t=63138000  000 -> 001
+    [pending] t=63373000  001 -> 000
+SEG,12828,88,HALT,0
+  CYCLES: 12845  (program start to done_o)
+  XFER_CYCLES: 10240  (79% of total, host port busy)
+  NON_INTERFACE_ACTIVE_CYCLES: 2605  (total minus bank/aux active union)
+  F7_ACTIVE_CYCLES: 2682  EXTERNAL_AUX_OVERLAP_CYCLES: 0
+AUDIT_CSV,12845,5120,3072,0,2048,40,10240,10280,0,251,1696,12842,2682,12842,10240,10280,3,5120,3072,0,2048,40
+R1_CSV,480,2682,0,8192,2048,2330,275
+  transfers consumed 40 of 40, SHAKE episodes pumped 8 of 8
+
+RESULT: PASS  all 17 buffers match the reference
+$finish called at time : 64825 ns : File "E:/FPGA_Projects/KYBER_DSA/rtl/tb/dataflow_full_tb.sv" Line 1454

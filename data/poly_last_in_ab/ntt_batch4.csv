@@ -1,0 +1,7 @@
+modulus,operation,batch4_cycles,separate4_cycles,saved_cycles,reduction_pct,coefficient_errors,result
+Kyber (q=3329),forward NTT,534,792,258,32.58,0,PASS
+Dilithium (q=8380417),forward NTT,610,904,294,32.52,0,PASS
+Kyber (q=3329),NTT->INTT roundtrip,,,,,1023,FAIL
+Dilithium (q=8380417),NTT->INTT roundtrip,,,,,1024,FAIL
+Kyber (q=3329),PWM,,,,,1022,FAIL
+Dilithium (q=8380417),PWM,,,,,1024,FAIL

@@ -1,0 +1,2 @@
+board,mode,stream_width_bits,dma_clock_mhz,measurement_point,transfer_bytes,captures_n,startup_cycles,startup_ns,axis_beats_observed,bytes_implied,min,max,mean,std,source
+ZCU104 (xczu7ev-ffvc1156-2-e),AXI-DMA register mode (MM2S),64,100,MM2S_LENGTH (0x41E00028) AW handshake -> first MM2S AXIS tvalid,4096,1,56,560,512,4096,56,56,56,0,vivado_jobs/outbox/p19_dma_char_measure/ila_capture.csv

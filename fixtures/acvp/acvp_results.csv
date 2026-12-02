@@ -1,0 +1,856 @@
+operation,parameter_set,tgId,tcId,result,note
+ML-KEM keyGen,ML-KEM-512,1,1,PASS,
+ML-KEM keyGen,ML-KEM-512,1,2,PASS,
+ML-KEM keyGen,ML-KEM-512,1,3,PASS,
+ML-KEM keyGen,ML-KEM-512,1,4,PASS,
+ML-KEM keyGen,ML-KEM-512,1,5,PASS,
+ML-KEM keyGen,ML-KEM-512,1,6,PASS,
+ML-KEM keyGen,ML-KEM-512,1,7,PASS,
+ML-KEM keyGen,ML-KEM-512,1,8,PASS,
+ML-KEM keyGen,ML-KEM-512,1,9,PASS,
+ML-KEM keyGen,ML-KEM-512,1,10,PASS,
+ML-KEM keyGen,ML-KEM-512,1,11,PASS,
+ML-KEM keyGen,ML-KEM-512,1,12,PASS,
+ML-KEM keyGen,ML-KEM-512,1,13,PASS,
+ML-KEM keyGen,ML-KEM-512,1,14,PASS,
+ML-KEM keyGen,ML-KEM-512,1,15,PASS,
+ML-KEM keyGen,ML-KEM-512,1,16,PASS,
+ML-KEM keyGen,ML-KEM-512,1,17,PASS,
+ML-KEM keyGen,ML-KEM-512,1,18,PASS,
+ML-KEM keyGen,ML-KEM-512,1,19,PASS,
+ML-KEM keyGen,ML-KEM-512,1,20,PASS,
+ML-KEM keyGen,ML-KEM-512,1,21,PASS,
+ML-KEM keyGen,ML-KEM-512,1,22,PASS,
+ML-KEM keyGen,ML-KEM-512,1,23,PASS,
+ML-KEM keyGen,ML-KEM-512,1,24,PASS,
+ML-KEM keyGen,ML-KEM-512,1,25,PASS,
+ML-KEM keyGen,ML-KEM-768,2,26,PASS,
+ML-KEM keyGen,ML-KEM-768,2,27,PASS,
+ML-KEM keyGen,ML-KEM-768,2,28,PASS,
+ML-KEM keyGen,ML-KEM-768,2,29,PASS,
+ML-KEM keyGen,ML-KEM-768,2,30,PASS,
+ML-KEM keyGen,ML-KEM-768,2,31,PASS,
+ML-KEM keyGen,ML-KEM-768,2,32,PASS,
+ML-KEM keyGen,ML-KEM-768,2,33,PASS,
+ML-KEM keyGen,ML-KEM-768,2,34,PASS,
+ML-KEM keyGen,ML-KEM-768,2,35,PASS,
+ML-KEM keyGen,ML-KEM-768,2,36,PASS,
+ML-KEM keyGen,ML-KEM-768,2,37,PASS,
+ML-KEM keyGen,ML-KEM-768,2,38,PASS,
+ML-KEM keyGen,ML-KEM-768,2,39,PASS,
+ML-KEM keyGen,ML-KEM-768,2,40,PASS,
+ML-KEM keyGen,ML-KEM-768,2,41,PASS,
+ML-KEM keyGen,ML-KEM-768,2,42,PASS,
+ML-KEM keyGen,ML-KEM-768,2,43,PASS,
+ML-KEM keyGen,ML-KEM-768,2,44,PASS,
+ML-KEM keyGen,ML-KEM-768,2,45,PASS,
+ML-KEM keyGen,ML-KEM-768,2,46,PASS,
+ML-KEM keyGen,ML-KEM-768,2,47,PASS,
+ML-KEM keyGen,ML-KEM-768,2,48,PASS,
+ML-KEM keyGen,ML-KEM-768,2,49,PASS,
+ML-KEM keyGen,ML-KEM-768,2,50,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,51,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,52,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,53,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,54,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,55,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,56,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,57,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,58,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,59,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,60,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,61,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,62,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,63,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,64,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,65,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,66,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,67,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,68,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,69,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,70,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,71,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,72,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,73,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,74,PASS,
+ML-KEM keyGen,ML-KEM-1024,3,75,PASS,
+ML-KEM encaps,ML-KEM-512,1,1,PASS,
+ML-KEM encaps,ML-KEM-512,1,2,PASS,
+ML-KEM encaps,ML-KEM-512,1,3,PASS,
+ML-KEM encaps,ML-KEM-512,1,4,PASS,
+ML-KEM encaps,ML-KEM-512,1,5,PASS,
+ML-KEM encaps,ML-KEM-512,1,6,PASS,
+ML-KEM encaps,ML-KEM-512,1,7,PASS,
+ML-KEM encaps,ML-KEM-512,1,8,PASS,
+ML-KEM encaps,ML-KEM-512,1,9,PASS,
+ML-KEM encaps,ML-KEM-512,1,10,PASS,
+ML-KEM encaps,ML-KEM-512,1,11,PASS,
+ML-KEM encaps,ML-KEM-512,1,12,PASS,
+ML-KEM encaps,ML-KEM-512,1,13,PASS,
+ML-KEM encaps,ML-KEM-512,1,14,PASS,
+ML-KEM encaps,ML-KEM-512,1,15,PASS,
+ML-KEM encaps,ML-KEM-512,1,16,PASS,
+ML-KEM encaps,ML-KEM-512,1,17,PASS,
+ML-KEM encaps,ML-KEM-512,1,18,PASS,
+ML-KEM encaps,ML-KEM-512,1,19,PASS,
+ML-KEM encaps,ML-KEM-512,1,20,PASS,
+ML-KEM encaps,ML-KEM-512,1,21,PASS,
+ML-KEM encaps,ML-KEM-512,1,22,PASS,
+ML-KEM encaps,ML-KEM-512,1,23,PASS,
+ML-KEM encaps,ML-KEM-512,1,24,PASS,
+ML-KEM encaps,ML-KEM-512,1,25,PASS,
+ML-KEM encaps,ML-KEM-768,2,26,PASS,
+ML-KEM encaps,ML-KEM-768,2,27,PASS,
+ML-KEM encaps,ML-KEM-768,2,28,PASS,
+ML-KEM encaps,ML-KEM-768,2,29,PASS,
+ML-KEM encaps,ML-KEM-768,2,30,PASS,
+ML-KEM encaps,ML-KEM-768,2,31,PASS,
+ML-KEM encaps,ML-KEM-768,2,32,PASS,
+ML-KEM encaps,ML-KEM-768,2,33,PASS,
+ML-KEM encaps,ML-KEM-768,2,34,PASS,
+ML-KEM encaps,ML-KEM-768,2,35,PASS,
+ML-KEM encaps,ML-KEM-768,2,36,PASS,
+ML-KEM encaps,ML-KEM-768,2,37,PASS,
+ML-KEM encaps,ML-KEM-768,2,38,PASS,
+ML-KEM encaps,ML-KEM-768,2,39,PASS,
+ML-KEM encaps,ML-KEM-768,2,40,PASS,
+ML-KEM encaps,ML-KEM-768,2,41,PASS,
+ML-KEM encaps,ML-KEM-768,2,42,PASS,
+ML-KEM encaps,ML-KEM-768,2,43,PASS,
+ML-KEM encaps,ML-KEM-768,2,44,PASS,
+ML-KEM encaps,ML-KEM-768,2,45,PASS,
+ML-KEM encaps,ML-KEM-768,2,46,PASS,
+ML-KEM encaps,ML-KEM-768,2,47,PASS,
+ML-KEM encaps,ML-KEM-768,2,48,PASS,
+ML-KEM encaps,ML-KEM-768,2,49,PASS,
+ML-KEM encaps,ML-KEM-768,2,50,PASS,
+ML-KEM encaps,ML-KEM-1024,3,51,PASS,
+ML-KEM encaps,ML-KEM-1024,3,52,PASS,
+ML-KEM encaps,ML-KEM-1024,3,53,PASS,
+ML-KEM encaps,ML-KEM-1024,3,54,PASS,
+ML-KEM encaps,ML-KEM-1024,3,55,PASS,
+ML-KEM encaps,ML-KEM-1024,3,56,PASS,
+ML-KEM encaps,ML-KEM-1024,3,57,PASS,
+ML-KEM encaps,ML-KEM-1024,3,58,PASS,
+ML-KEM encaps,ML-KEM-1024,3,59,PASS,
+ML-KEM encaps,ML-KEM-1024,3,60,PASS,
+ML-KEM encaps,ML-KEM-1024,3,61,PASS,
+ML-KEM encaps,ML-KEM-1024,3,62,PASS,
+ML-KEM encaps,ML-KEM-1024,3,63,PASS,
+ML-KEM encaps,ML-KEM-1024,3,64,PASS,
+ML-KEM encaps,ML-KEM-1024,3,65,PASS,
+ML-KEM encaps,ML-KEM-1024,3,66,PASS,
+ML-KEM encaps,ML-KEM-1024,3,67,PASS,
+ML-KEM encaps,ML-KEM-1024,3,68,PASS,
+ML-KEM encaps,ML-KEM-1024,3,69,PASS,
+ML-KEM encaps,ML-KEM-1024,3,70,PASS,
+ML-KEM encaps,ML-KEM-1024,3,71,PASS,
+ML-KEM encaps,ML-KEM-1024,3,72,PASS,
+ML-KEM encaps,ML-KEM-1024,3,73,PASS,
+ML-KEM encaps,ML-KEM-1024,3,74,PASS,
+ML-KEM encaps,ML-KEM-1024,3,75,PASS,
+ML-KEM decaps,ML-KEM-512,4,76,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-512,4,77,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-512,4,78,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-512,4,79,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-512,4,80,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-512,4,81,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-512,4,82,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-512,4,83,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-512,4,84,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-512,4,85,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,86,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,87,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,88,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-768,5,89,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,90,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,91,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-768,5,92,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-768,5,93,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-768,5,94,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-768,5,95,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-1024,6,96,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-1024,6,97,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-1024,6,98,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-1024,6,99,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-1024,6,100,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-1024,6,101,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-1024,6,102,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-1024,6,103,PASS,valid decapsulation
+ML-KEM decaps,ML-KEM-1024,6,104,PASS,modified ciphertext
+ML-KEM decaps,ML-KEM-1024,6,105,PASS,modified ciphertext
+ML-KEM dk check (host),ML-KEM-512,7,106,PASS,modified H
+ML-KEM dk check (host),ML-KEM-512,7,107,PASS,modified H
+ML-KEM dk check (host),ML-KEM-512,7,108,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-512,7,109,PASS,modified H
+ML-KEM dk check (host),ML-KEM-512,7,110,PASS,modified H
+ML-KEM dk check (host),ML-KEM-512,7,111,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-512,7,112,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-512,7,113,PASS,modified H
+ML-KEM dk check (host),ML-KEM-512,7,114,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-512,7,115,PASS,valid decapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,116,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,117,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-512,8,118,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-512,8,119,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-512,8,120,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,121,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,122,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,123,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-512,8,124,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-512,8,125,PASS,noisy linear system values too large
+ML-KEM dk check (host),ML-KEM-768,9,126,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-768,9,127,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-768,9,128,PASS,modified H
+ML-KEM dk check (host),ML-KEM-768,9,129,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-768,9,130,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-768,9,131,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-768,9,132,PASS,modified H
+ML-KEM dk check (host),ML-KEM-768,9,133,PASS,modified H
+ML-KEM dk check (host),ML-KEM-768,9,134,PASS,modified H
+ML-KEM dk check (host),ML-KEM-768,9,135,PASS,modified H
+ML-KEM ek check (host),ML-KEM-768,10,136,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-768,10,137,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-768,10,138,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-768,10,139,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-768,10,140,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-768,10,141,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-768,10,142,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-768,10,143,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-768,10,144,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-768,10,145,PASS,noisy linear system values too large
+ML-KEM dk check (host),ML-KEM-1024,11,146,PASS,modified H
+ML-KEM dk check (host),ML-KEM-1024,11,147,PASS,modified H
+ML-KEM dk check (host),ML-KEM-1024,11,148,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-1024,11,149,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-1024,11,150,PASS,modified H
+ML-KEM dk check (host),ML-KEM-1024,11,151,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-1024,11,152,PASS,modified H
+ML-KEM dk check (host),ML-KEM-1024,11,153,PASS,valid decapsulation key
+ML-KEM dk check (host),ML-KEM-1024,11,154,PASS,modified H
+ML-KEM dk check (host),ML-KEM-1024,11,155,PASS,valid decapsulation key
+ML-KEM ek check (host),ML-KEM-1024,12,156,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-1024,12,157,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-1024,12,158,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-1024,12,159,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-1024,12,160,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-1024,12,161,PASS,valid encapsulation key
+ML-KEM ek check (host),ML-KEM-1024,12,162,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-1024,12,163,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-1024,12,164,PASS,noisy linear system values too large
+ML-KEM ek check (host),ML-KEM-1024,12,165,PASS,valid encapsulation key
+ML-DSA keyGen,ML-DSA-44,1,1,PASS,
+ML-DSA keyGen,ML-DSA-44,1,2,PASS,
+ML-DSA keyGen,ML-DSA-44,1,3,PASS,
+ML-DSA keyGen,ML-DSA-44,1,4,PASS,
+ML-DSA keyGen,ML-DSA-44,1,5,PASS,
+ML-DSA keyGen,ML-DSA-44,1,6,PASS,
+ML-DSA keyGen,ML-DSA-44,1,7,PASS,
+ML-DSA keyGen,ML-DSA-44,1,8,PASS,
+ML-DSA keyGen,ML-DSA-44,1,9,PASS,
+ML-DSA keyGen,ML-DSA-44,1,10,PASS,
+ML-DSA keyGen,ML-DSA-44,1,11,PASS,
+ML-DSA keyGen,ML-DSA-44,1,12,PASS,
+ML-DSA keyGen,ML-DSA-44,1,13,PASS,
+ML-DSA keyGen,ML-DSA-44,1,14,PASS,
+ML-DSA keyGen,ML-DSA-44,1,15,PASS,
+ML-DSA keyGen,ML-DSA-44,1,16,PASS,
+ML-DSA keyGen,ML-DSA-44,1,17,PASS,
+ML-DSA keyGen,ML-DSA-44,1,18,PASS,
+ML-DSA keyGen,ML-DSA-44,1,19,PASS,
+ML-DSA keyGen,ML-DSA-44,1,20,PASS,
+ML-DSA keyGen,ML-DSA-44,1,21,PASS,
+ML-DSA keyGen,ML-DSA-44,1,22,PASS,
+ML-DSA keyGen,ML-DSA-44,1,23,PASS,
+ML-DSA keyGen,ML-DSA-44,1,24,PASS,
+ML-DSA keyGen,ML-DSA-44,1,25,PASS,
+ML-DSA keyGen,ML-DSA-65,2,26,PASS,
+ML-DSA keyGen,ML-DSA-65,2,27,PASS,
+ML-DSA keyGen,ML-DSA-65,2,28,PASS,
+ML-DSA keyGen,ML-DSA-65,2,29,PASS,
+ML-DSA keyGen,ML-DSA-65,2,30,PASS,
+ML-DSA keyGen,ML-DSA-65,2,31,PASS,
+ML-DSA keyGen,ML-DSA-65,2,32,PASS,
+ML-DSA keyGen,ML-DSA-65,2,33,PASS,
+ML-DSA keyGen,ML-DSA-65,2,34,PASS,
+ML-DSA keyGen,ML-DSA-65,2,35,PASS,
+ML-DSA keyGen,ML-DSA-65,2,36,PASS,
+ML-DSA keyGen,ML-DSA-65,2,37,PASS,
+ML-DSA keyGen,ML-DSA-65,2,38,PASS,
+ML-DSA keyGen,ML-DSA-65,2,39,PASS,
+ML-DSA keyGen,ML-DSA-65,2,40,PASS,
+ML-DSA keyGen,ML-DSA-65,2,41,PASS,
+ML-DSA keyGen,ML-DSA-65,2,42,PASS,
+ML-DSA keyGen,ML-DSA-65,2,43,PASS,
+ML-DSA keyGen,ML-DSA-65,2,44,PASS,
+ML-DSA keyGen,ML-DSA-65,2,45,PASS,
+ML-DSA keyGen,ML-DSA-65,2,46,PASS,
+ML-DSA keyGen,ML-DSA-65,2,47,PASS,
+ML-DSA keyGen,ML-DSA-65,2,48,PASS,
+ML-DSA keyGen,ML-DSA-65,2,49,PASS,
+ML-DSA keyGen,ML-DSA-65,2,50,PASS,
+ML-DSA keyGen,ML-DSA-87,3,51,PASS,
+ML-DSA keyGen,ML-DSA-87,3,52,PASS,
+ML-DSA keyGen,ML-DSA-87,3,53,PASS,
+ML-DSA keyGen,ML-DSA-87,3,54,PASS,
+ML-DSA keyGen,ML-DSA-87,3,55,PASS,
+ML-DSA keyGen,ML-DSA-87,3,56,PASS,
+ML-DSA keyGen,ML-DSA-87,3,57,PASS,
+ML-DSA keyGen,ML-DSA-87,3,58,PASS,
+ML-DSA keyGen,ML-DSA-87,3,59,PASS,
+ML-DSA keyGen,ML-DSA-87,3,60,PASS,
+ML-DSA keyGen,ML-DSA-87,3,61,PASS,
+ML-DSA keyGen,ML-DSA-87,3,62,PASS,
+ML-DSA keyGen,ML-DSA-87,3,63,PASS,
+ML-DSA keyGen,ML-DSA-87,3,64,PASS,
+ML-DSA keyGen,ML-DSA-87,3,65,PASS,
+ML-DSA keyGen,ML-DSA-87,3,66,PASS,
+ML-DSA keyGen,ML-DSA-87,3,67,PASS,
+ML-DSA keyGen,ML-DSA-87,3,68,PASS,
+ML-DSA keyGen,ML-DSA-87,3,69,PASS,
+ML-DSA keyGen,ML-DSA-87,3,70,PASS,
+ML-DSA keyGen,ML-DSA-87,3,71,PASS,
+ML-DSA keyGen,ML-DSA-87,3,72,PASS,
+ML-DSA keyGen,ML-DSA-87,3,73,PASS,
+ML-DSA keyGen,ML-DSA-87,3,74,PASS,
+ML-DSA keyGen,ML-DSA-87,3,75,PASS,
+ML-DSA sigGen,ML-DSA-44,1,1,PASS,"external/pure/det, 23 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,2,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,3,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,4,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,5,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,6,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,7,PASS,"external/pure/det, 13 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,8,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,9,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,10,PASS,"external/pure/det, 15 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,11,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,12,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,13,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,14,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,1,15,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,16,PASS,"external/preHash/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,17,PASS,"external/preHash/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,18,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,19,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,20,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,21,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,22,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,23,PASS,"external/preHash/det, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,24,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,25,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,26,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,27,PASS,"external/preHash/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,28,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,29,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,2,30,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,31,PASS,"external/pure/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,32,PASS,"external/pure/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,33,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,34,PASS,"external/pure/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,35,PASS,"external/pure/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,36,PASS,"external/pure/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,37,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,38,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,39,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,40,PASS,"external/pure/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,41,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,42,PASS,"external/pure/det, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,43,PASS,"external/pure/det, 13 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,44,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,3,45,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,46,PASS,"external/preHash/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,47,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,48,PASS,"external/preHash/det, 13 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,49,PASS,"external/preHash/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,50,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,51,PASS,"external/preHash/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,52,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,53,PASS,"external/preHash/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,54,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,55,PASS,"external/preHash/det, 24 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,56,PASS,"external/preHash/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,57,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,58,PASS,"external/preHash/det, 8 attempt(s), hint restart"
+ML-DSA sigGen,ML-DSA-65,4,59,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,4,60,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,61,PASS,"external/pure/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,62,PASS,"external/pure/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,63,PASS,"external/pure/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,64,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,65,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,66,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,67,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,68,PASS,"external/pure/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,69,PASS,"external/pure/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,70,PASS,"external/pure/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,71,PASS,"external/pure/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,72,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,73,PASS,"external/pure/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,74,PASS,"external/pure/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,5,75,PASS,"external/pure/det, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,76,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,77,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,78,PASS,"external/preHash/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,79,PASS,"external/preHash/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,80,PASS,"external/preHash/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,81,PASS,"external/preHash/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,82,PASS,"external/preHash/det, 14 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,83,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,84,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,85,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,86,PASS,"external/preHash/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,87,PASS,"external/preHash/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,88,PASS,"external/preHash/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,89,PASS,"external/preHash/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,6,90,PASS,"external/preHash/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,91,PASS,"internal/none/externalMu/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,92,PASS,"internal/none/externalMu/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,93,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,94,PASS,"internal/none/externalMu/det, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,95,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,96,PASS,"internal/none/externalMu/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,97,PASS,"internal/none/externalMu/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,98,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,99,PASS,"internal/none/externalMu/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,100,PASS,"internal/none/externalMu/det, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,101,PASS,"internal/none/externalMu/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,102,PASS,"internal/none/externalMu/det, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,103,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,104,PASS,"internal/none/externalMu/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,7,105,PASS,"internal/none/externalMu/det, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,106,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,107,PASS,"internal/none/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,108,PASS,"internal/none/det, 15 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,109,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,110,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,111,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,112,PASS,"internal/none/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,113,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,114,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,115,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,116,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,117,PASS,"internal/none/det, 11 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,118,PASS,"internal/none/det, 11 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,119,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,8,120,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,121,PASS,"internal/none/externalMu/det, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,122,PASS,"internal/none/externalMu/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,123,PASS,"internal/none/externalMu/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,124,PASS,"internal/none/externalMu/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,125,PASS,"internal/none/externalMu/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,126,PASS,"internal/none/externalMu/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,127,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,128,PASS,"internal/none/externalMu/det, 17 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,129,PASS,"internal/none/externalMu/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,130,PASS,"internal/none/externalMu/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,131,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,132,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,133,PASS,"internal/none/externalMu/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,134,PASS,"internal/none/externalMu/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,9,135,PASS,"internal/none/externalMu/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,136,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,137,PASS,"internal/none/det, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,138,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,139,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,140,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,141,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,142,PASS,"internal/none/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,143,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,144,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,145,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,146,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,147,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,148,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,149,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,10,150,PASS,"internal/none/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,151,PASS,"internal/none/externalMu/det, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,152,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,153,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,154,PASS,"internal/none/externalMu/det, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,155,PASS,"internal/none/externalMu/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,156,PASS,"internal/none/externalMu/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,157,PASS,"internal/none/externalMu/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,158,PASS,"internal/none/externalMu/det, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,159,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,160,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,161,PASS,"internal/none/externalMu/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,162,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,163,PASS,"internal/none/externalMu/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,164,PASS,"internal/none/externalMu/det, 21 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,11,165,PASS,"internal/none/externalMu/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,166,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,167,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,168,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,169,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,170,PASS,"internal/none/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,171,PASS,"internal/none/det, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,172,PASS,"internal/none/det, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,173,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,174,PASS,"internal/none/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,175,PASS,"internal/none/det, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,176,PASS,"internal/none/det, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,177,PASS,"internal/none/det, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,178,PASS,"internal/none/det, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,179,PASS,"internal/none/det, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,12,180,PASS,"internal/none/det, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,181,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,182,PASS,"external/pure/hedged, 13 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,183,PASS,"external/pure/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,184,PASS,"external/pure/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,185,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,186,PASS,"external/pure/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,187,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,188,PASS,"external/pure/hedged, 15 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,189,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,190,PASS,"external/pure/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,191,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,192,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,193,PASS,"external/pure/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,194,PASS,"external/pure/hedged, 17 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,13,195,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,196,PASS,"external/preHash/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,197,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,198,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,199,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,200,PASS,"external/preHash/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,201,PASS,"external/preHash/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,202,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,203,PASS,"external/preHash/hedged, 18 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,204,PASS,"external/preHash/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,205,PASS,"external/preHash/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,206,PASS,"external/preHash/hedged, 13 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,207,PASS,"external/preHash/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,208,PASS,"external/preHash/hedged, 8 attempt(s), hint restart"
+ML-DSA sigGen,ML-DSA-44,14,209,PASS,"external/preHash/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,14,210,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,211,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,212,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,213,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,214,PASS,"external/pure/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,215,PASS,"external/pure/hedged, 16 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,216,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,217,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,218,PASS,"external/pure/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,219,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,220,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,221,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,222,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,223,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,224,PASS,"external/pure/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,15,225,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,226,PASS,"external/preHash/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,227,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,228,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,229,PASS,"external/preHash/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,230,PASS,"external/preHash/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,231,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,232,PASS,"external/preHash/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,233,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,234,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,235,PASS,"external/preHash/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,236,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,237,PASS,"external/preHash/hedged, 11 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,238,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,239,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,16,240,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,241,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,242,PASS,"external/pure/hedged, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,243,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,244,PASS,"external/pure/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,245,PASS,"external/pure/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,246,PASS,"external/pure/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,247,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,248,PASS,"external/pure/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,249,PASS,"external/pure/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,250,PASS,"external/pure/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,251,PASS,"external/pure/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,252,PASS,"external/pure/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,253,PASS,"external/pure/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,254,PASS,"external/pure/hedged, 11 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,17,255,PASS,"external/pure/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,256,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,257,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,258,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,259,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,260,PASS,"external/preHash/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,261,PASS,"external/preHash/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,262,PASS,"external/preHash/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,263,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,264,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,265,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,266,PASS,"external/preHash/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,267,PASS,"external/preHash/hedged, 4 attempt(s), hint restart"
+ML-DSA sigGen,ML-DSA-87,18,268,PASS,"external/preHash/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,269,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,18,270,PASS,"external/preHash/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,271,PASS,"internal/none/externalMu/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,272,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,273,PASS,"internal/none/externalMu/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,274,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,275,PASS,"internal/none/externalMu/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,276,PASS,"internal/none/externalMu/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,277,PASS,"internal/none/externalMu/hedged, 18 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,278,PASS,"internal/none/externalMu/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,279,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,280,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,281,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,282,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,283,PASS,"internal/none/externalMu/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,284,PASS,"internal/none/externalMu/hedged, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,19,285,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,286,PASS,"internal/none/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,287,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,288,PASS,"internal/none/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,289,PASS,"internal/none/hedged, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,290,PASS,"internal/none/hedged, 10 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,291,PASS,"internal/none/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,292,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,293,PASS,"internal/none/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,294,PASS,"internal/none/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,295,PASS,"internal/none/hedged, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,296,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,297,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,298,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,299,PASS,"internal/none/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-44,20,300,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,301,PASS,"internal/none/externalMu/hedged, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,302,PASS,"internal/none/externalMu/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,303,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,304,PASS,"internal/none/externalMu/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,305,PASS,"internal/none/externalMu/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,306,PASS,"internal/none/externalMu/hedged, 7 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,307,PASS,"internal/none/externalMu/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,308,PASS,"internal/none/externalMu/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,309,PASS,"internal/none/externalMu/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,310,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,311,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,312,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,313,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,314,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,21,315,PASS,"internal/none/externalMu/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,316,PASS,"internal/none/hedged, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,317,PASS,"internal/none/hedged, 16 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,318,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,319,PASS,"internal/none/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,320,PASS,"internal/none/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,321,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,322,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,323,PASS,"internal/none/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,324,PASS,"internal/none/hedged, 17 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,325,PASS,"internal/none/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,326,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,327,PASS,"internal/none/hedged, 9 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,328,PASS,"internal/none/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,329,PASS,"internal/none/hedged, 23 attempt(s)"
+ML-DSA sigGen,ML-DSA-65,22,330,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,331,PASS,"internal/none/externalMu/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,332,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,333,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,334,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,335,PASS,"internal/none/externalMu/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,336,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,337,PASS,"internal/none/externalMu/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,338,PASS,"internal/none/externalMu/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,339,PASS,"internal/none/externalMu/hedged, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,340,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,341,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,342,PASS,"internal/none/externalMu/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,343,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,344,PASS,"internal/none/externalMu/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,23,345,PASS,"internal/none/externalMu/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,346,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,347,PASS,"internal/none/hedged, 1 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,348,PASS,"internal/none/hedged, 3 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,349,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,350,PASS,"internal/none/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,351,PASS,"internal/none/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,352,PASS,"internal/none/hedged, 6 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,353,PASS,"internal/none/hedged, 8 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,354,PASS,"internal/none/hedged, 12 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,355,PASS,"internal/none/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,356,PASS,"internal/none/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,357,PASS,"internal/none/hedged, 4 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,358,PASS,"internal/none/hedged, 5 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,359,PASS,"internal/none/hedged, 2 attempt(s)"
+ML-DSA sigGen,ML-DSA-87,24,360,PASS,"internal/none/hedged, 11 attempt(s)"
+ML-DSA sigVer,ML-DSA-44,1,1,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,2,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,3,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,1,4,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,5,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,6,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,7,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,1,8,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,9,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,1,10,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,11,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,1,12,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,13,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,1,14,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,1,15,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,2,16,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,17,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,2,18,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,19,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,20,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,21,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,2,22,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,23,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,24,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,25,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,2,26,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,2,27,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,2,28,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,2,29,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,2,30,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,31,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,32,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,3,33,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,3,34,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,35,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,36,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,37,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,38,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,3,39,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,40,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,41,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,3,42,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,3,43,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,3,44,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,3,45,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,46,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,4,47,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,4,48,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,4,49,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,50,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,51,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,52,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,4,53,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,54,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,4,55,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,56,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,57,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,4,58,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,59,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,4,60,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,61,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,62,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,63,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,5,64,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,65,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,5,66,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,67,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,5,68,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,69,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,5,70,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,5,71,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,72,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,73,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,5,74,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,5,75,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,76,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,6,77,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,78,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,79,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,80,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,6,81,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,82,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,83,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,84,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,6,85,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,6,86,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,87,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,6,88,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,6,89,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,6,90,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,91,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,7,92,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,93,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,94,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,7,95,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,96,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,7,97,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,98,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,99,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,7,100,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,101,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,102,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,103,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,7,104,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,7,105,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,8,106,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,107,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,8,108,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,109,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,110,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,111,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,112,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,8,113,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,8,114,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,8,115,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,116,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-44,8,117,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,118,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-44,8,119,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-44,8,120,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,121,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,9,122,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,9,123,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,124,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,125,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,126,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,127,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,128,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,9,129,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,9,130,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,131,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,132,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,133,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,9,134,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,9,135,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,10,136,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,10,137,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,10,138,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,139,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,140,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,141,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,142,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,143,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,10,144,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,145,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-65,10,146,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-65,10,147,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,148,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,149,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-65,10,150,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,11,151,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,152,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,153,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,154,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,155,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,11,156,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,11,157,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,11,158,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,11,159,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,11,160,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,161,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,162,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,11,163,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,164,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,11,165,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,166,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,12,167,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,168,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,12,169,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,170,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,12,171,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,172,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,173,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,174,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,175,PASS,modified signature - commitment; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,176,PASS,modified signature - hint; expected False; host: hint decoding
+ML-DSA sigVer,ML-DSA-87,12,177,PASS,modified signature - z; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,178,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match
+ML-DSA sigVer,ML-DSA-87,12,179,PASS,modified message; expected False; accelerator: c-tilde mismatch
+ML-DSA sigVer,ML-DSA-87,12,180,PASS,valid signature and message - signature should verify successfully; expected True; accelerator: c-tilde match

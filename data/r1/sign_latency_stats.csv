@@ -1,0 +1,4 @@
+param_set,signatures,first_attempt_us,mean_us,median_us,p95_us,p99_us,max_us,mean_over_first,setup_us,rejected_attempt_us,accepted_attempt_us,model_max_err_pct,rtl_runs
+ml_dsa_44,10000,276.3,908.7,657.0,2370.1,3512.1,8270.7,3.29,56.7,190.3,218.6,0.01,5
+ml_dsa_65,10000,440.5,1715.1,1353.2,4699.8,6829.5,13827.0,3.89,92.4,304.2,347.1,0.0,5
+ml_dsa_87,10000,707.4,2163.4,1705.0,5695.0,8188.8,15171.5,3.06,150.2,498.8,556.2,0.0,5

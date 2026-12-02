@@ -1,0 +1,4 @@
+status = PASS
+campaign_id = 85a8b6815bb29a4c7c3d0aed2052adf6000b9e213d931da38889491de73581d8
+cycles = 42678
+xfer_cycles = 34816

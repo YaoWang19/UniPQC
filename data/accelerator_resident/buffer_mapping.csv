@@ -1,0 +1,3 @@
+scope,mapping_changed,note
+headline_full_flows,NO,No resident microprogram was emitted because all six Mode-A flows are structurally infeasible.
+ntt_family_kernels,NO,Operands use the existing physical set/slot layout documented by ntt_engine_cg_p8; no algorithm buffer was remapped.

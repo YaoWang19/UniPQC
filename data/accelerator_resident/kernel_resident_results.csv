@@ -1,0 +1,11 @@
+kernel,scheme,status,resident_feasible,resident_cycles,resident_latency_us,measurement_boundary,operand_preload_cycles_excluded,final_readback_cycles_excluded,ext_bank_load_beats,ext_bank_store_beats,external_aux_in_beats,external_aux_out_beats,external_shake_input_beats,external_intermediate_events,ntt_busy_cycles,shake_busy_cycles,aux_busy_cycles,dut_backpressure_cycles,buffers_checked,buffer_errors,assertion_failures,bad_opcode,stream_mismatch,result
+mlkem_forward_ntt,ML-KEM,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,199,0.677,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,198,0,0,0,256,0,0,0,0,PASS
+mlkem_intt,ML-KEM,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,244,0.830,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,243,0,0,0,256,0,0,0,0,PASS
+mlkem_basemul,ML-KEM,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,186,0.632,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,180,0,0,0,256,0,0,0,0,PASS
+mldsa_forward_ntt,ML-DSA,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,227,0.772,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,226,0,0,0,256,0,0,0,0,PASS
+mldsa_pointwise,ML-DSA,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,47,0.160,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,46,0,0,0,256,0,0,0,0,PASS
+mldsa_intt,ML-DSA,FULLY_KERNEL_RESIDENT_WITH_CURRENT_RTL,YES,272,0.925,accepted_start_to_done_after_final_drain,YES,YES,0,0,0,0,0,0,271,0,0,0,256,0,0,0,0,PASS
+shake,dual-mode,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,N/A,N/A,SHAKE absorb bytes are available only on the external SHAKE input,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_RUN_MODE_A_INFEASIBLE
+shake_to_sampler,dual-mode,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,N/A,N/A,sampler output has no sink into local coefficient memory,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_RUN_MODE_A_INFEASIBLE
+compress,dual-mode,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,N/A,N/A,operand and result are exposed only through host-facing AUX ports,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_RUN_MODE_A_INFEASIBLE
+decompress,dual-mode,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,N/A,N/A,operand and result are exposed only through host-facing AUX ports,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT_RUN_MODE_A_INFEASIBLE

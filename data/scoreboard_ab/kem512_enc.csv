@@ -1,0 +1,3 @@
+param_set,flow,arm,arm_description,job,total_cycles,bank_aux_union,all_external_union,any_engine_busy,engine_bankaux_overlap,engine_all_ext_overlap,buffers_checked,result
+ML-KEM-512,Encaps,A,A: per-engine scoreboard (shipped),m3_sb_kem512_enc_A_20260910a,19419,15884,15929,19416,15884,15929,29,PASS
+ML-KEM-512,Encaps,B,B: GLOBAL_WAIT_BASELINE (no instruction issues while pending != 0),m3_sb_kem512_enc_B_20260910b,19454,15884,15929,19451,15884,15929,29,PASS

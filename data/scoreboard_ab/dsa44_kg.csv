@@ -1,0 +1,3 @@
+param_set,flow,arm,arm_description,job,total_cycles,bank_aux_union,all_external_union,any_engine_busy,engine_bankaux_overlap,engine_all_ext_overlap,buffers_checked,result
+ML-DSA-44,KeyGen,A,A: per-engine scoreboard (shipped),m3_sb_dsa44_kg_A_20260910c,45150,36880,37032,45147,36880,37032,49,PASS
+ML-DSA-44,KeyGen,B,B: GLOBAL_WAIT_BASELINE (no instruction issues while pending != 0),m3_sb_dsa44_kg_B_20260910c,45242,36880,37032,45239,36880,37032,49,PASS

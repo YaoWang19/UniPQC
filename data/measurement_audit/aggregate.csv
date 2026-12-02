@@ -1,0 +1,7 @@
+metric,min_pct,max_pct,mean_pct,aggregate_pct
+bank_aux_active_pct,79.72,84.08,81.97,82.66
+all_external_active_pct,80.03,84.20,82.19,82.84
+engine_bankaux_overlap_pct,64.40,84.08,79.42,81.39
+engine_all_ext_overlap_pct,64.57,84.20,79.64,81.58
+aux_ready_low_stall_pct,0.00,82.53,65.96,74.77
+idle_pct,0.00,0.45,0.07,0.04

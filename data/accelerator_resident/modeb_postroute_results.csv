@@ -1,0 +1,3 @@
+scope,lut,logic_lut,lutram,srl,ff,ramb36,ramb18,uram,dsp48e2,ramb18_equivalent,target_period_ns,qualified_frequency_mhz,wns_ns,timing_met,device,vivado,checkpoint_source_job,postroute_evidence_job
+accelerator_u_dut,29849,29073,556,220,12614,53,32,0,32,138,5.700,175.43859649122805,0.140,YES,xczu7ev-ffvc1156-2-e,2025.2,ar_modeb_universal_postroute_20260911e,ar_modeb_postroute_finalize_20260911b
+registered_ooc_harness,29849,29073,556,220,12759,53,32,0,32,138,5.700,175.43859649122805,0.140,YES,xczu7ev-ffvc1156-2-e,2025.2,ar_modeb_universal_postroute_20260911e,ar_modeb_postroute_finalize_20260911b

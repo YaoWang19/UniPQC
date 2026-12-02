@@ -1,0 +1,5 @@
+arm,stage,dsp48e2,lut,ff,carry8,ramb36,ramb18,butterfly_instances,wns_ns
+pmersenne,post_synth,24,15436,5689,416,0,32,8,0.523
+pmersenne,post_route,24,15430,5711,416,0,32,8,0.341
+barrett,post_synth,72,14236,4648,312,0,32,8,0.560
+barrett,post_route,72,14232,4647,312,0,32,8,0.196

@@ -1,0 +1,3 @@
+family,modulus,vectors,max_x_tested,contract_bound_(q-1)^2,contract_bound_covered,expected_value_mismatches_vs_software_x_mod_q,named_boundary_values_present,named_boundary_values_required,missing_boundary_values
+ML-KEM (Kyber),3329,3007,11075584,11075584,yes,0,6,10,6657 6658 6659 9986
+ML-DSA (Dilithium),8380417,3007,70231372333056,70231372333056,yes,0,6,10,16760833 16760834 16760835 25141250

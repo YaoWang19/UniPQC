@@ -1,0 +1,27 @@
+ntt_engine_cg_p8 standalone -- DSP utilization
+job            = m7_ntt_engine_ooc_dsp_20260910a
+part           = xczu7ev-ffvc1156-2-e
+clock_period_ns= 3.400
+top            = ntt_engine_cg_p8_synth_wrap (reg-bounded OOC wrapper)
+scope          = the whole engine: 8 butterflies + 8 twiddle ROMs
+                 + coefficient banks + control
+
+metric                    pmersenne      barrett
+post-synth DSP48E2               24           72
+post-route DSP48E2               24           72
+post-synth LUT                15436        14236
+post-route LUT                15430        14232
+post-synth FF                  5689         4648
+post-route FF                  5711         4647
+post-route RAMB36                 0            0
+post-route RAMB18                32           32
+butterfly instances               8            8
+post-synth WNS ns             0.523        0.560
+post-route WNS ns             0.341        0.196
+
+CLAIM UNDER TEST: "8-BFU NTT = 24 DSP"
+  derived as 8 x 3 DSP from one OOC butterfly (r4_pm_bfu_probe).
+  measured here on the real engine, pseudo-Mersenne arm:
+    post-synth DSP48E2 = 24
+    post-route DSP48E2 = 24
+  VERDICT: 24 confirmed post-route.

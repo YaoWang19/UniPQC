@@ -1,0 +1,11 @@
+scheme,operation,unipqc_us,kali_us,unipqc_AT,kali_AT,ratio
+ML-KEM-1024,KeyGen,145.2,33.7,2.269,0.413,5.49
+ML-KEM-1024,Encaps,182.0,42.04,2.844,0.515,5.52
+ML-KEM-1024,Decaps,224.2,51.5,3.504,0.631,5.55
+ML-DSA-65,KeyGen,277.5,87.48,4.336,1.073,4.04
+ML-DSA-65,Verify,286.7,96.76,4.48,1.186,3.78
+ML-DSA-65,Sign (first attempt),440.5,180.54,6.883,2.214,3.11
+ML-DSA-65,Sign (mean),1715.1,180.54,26.801,2.214,12.11
+ML-KEM-1024 sum,sum,551.4,127.24,8.62,1.56,5.52
+"ML-DSA-65 sum, first-attempt Sign",sum,1004.6,364.78,15.7,4.47,3.51
+"ML-DSA-65 sum, mean Sign",sum,2279.3,364.78,35.62,4.47,7.96

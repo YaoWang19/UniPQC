@@ -1,0 +1,7 @@
+flow,fixture,instructions,transfers,shake_abs_episodes,primary_input_loads,intermediate_input_events,intermediate_roundtrip_exports,intermediate_host_only_exports,final_result_export_only,external_shake_abs_ops,reference_fullflow_cycles,status,resident_feasible,first_blocking_pc,first_blocking_opcode,protocol_scope_result
+ML-KEM-1024 KeyGen,mlkem_kg_1024,305,136,24,0,72,60,0,4,24,42696,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,1,OP_SHAKE_ABS,"K-PKE polynomial-path fixture, not complete ML-KEM.KeyGen"
+ML-KEM-1024 Encaps,dataflow_1024,373,178,25,5,92,76,0,5,25,53523,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,1,OP_SHAKE_ABS,"encapsulation polynomial-path fixture, not complete ML-KEM.Encaps"
+ML-KEM-1024 Decaps,decaps_1024,446,224,25,13,111,95,5,0,25,65944,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,0,OP_DECOMPRESS,"positive polynomial-path fixture, not complete ML-KEM.Decaps"
+ML-DSA-65 KeyGen,mldsa_kg_65,403,261,41,0,137,112,0,12,41,81607,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,1,OP_SHAKE_ABS,"key-generation polynomial-path fixture, not complete ML-DSA.KeyGen"
+ML-DSA-65 Sign,mldsa_sign_65_iter1,613,433,36,17,234,170,6,6,36,129540,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,1,OP_SHAKE_ABS,"first-attempt-accepted arithmetic fixture, not complete resident ML-DSA.Sign"
+ML-DSA-65 Verify,mldsa_verify_65,419,282,30,17,145,114,6,0,30,84317,NOT_FULLY_RESIDENT_WITH_CURRENT_RTL,NO,1,OP_SHAKE_ABS,"verification arithmetic fixture, not complete resident ML-DSA.Verify"

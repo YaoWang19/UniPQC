@@ -1,0 +1,76 @@
+Pseudo-Mersenne reducer -- resource evidence
+part xczu7ev-ffvc1156-2-e, clock period 3.400 ns
+
+SCOPE 1  reducer alone, reg-bounded out-of-context
+  job  r3_pmersenne_v2_probe_340_20260909c
+  tops mod_reduce_dualmod_p5_synth_wrap / mod_reduce_pmersenne_synth_wrap
+job            = r3_pmersenne_v2_probe_340_20260909c
+part           = xczu7ev-ffvc1156-2-e
+clock_period_ns= 3.400
+sim_vectors    = 6014
+sim_errors     = 0
+sim_status     = PASS
+
+metric        barrett  pmersenne    delta
+wns_ns          1.170      1.736        -
+path_ns         2.230      1.664   -25.4%
+lut                 0          0      n/a
+ff                105        260  +147.6%
+dsp48e2             6          0        -
+carry8             15         28        -
+
+barrett_timing_met   = YES
+pmersenne_timing_met = YES
+
+pipeline_stages: barrett 5, pmersenne 3
+note: arm B is iterative folding, not the flattened CSA form of
+      KaLi Fig. 3, so its LUT and path figures are an upper bound.
+
+SCOPE 2  one butterfly unit, reg-bounded out-of-context
+  job  r4_pm_bfu_probe_340_20260909d
+  tops butterfly_dualmod_p12_synth_wrap / butterfly_dualmod_p12_pm_synth_wrap
+job            = r4_pm_bfu_probe_340_20260909d
+part           = xczu7ev-ffvc1156-2-e
+clock_period_ns= 3.400
+scope          = one butterfly unit, reg-bounded OOC
+pipeline       = 12 stages in BOTH arms (both reducers are 5 stages)
+
+metric      BFU+barrett    BFU+pmers    delta
+wns_ns            1.170        1.170        -
+path_ns           2.230        2.230    +0.0%
+lut                 529          647   +22.3%
+ff                  525          658   +25.3%
+dsp48e2               9            3        -
+carry8               39           52        -
+
+barrett_timing_met   = YES
+pmersenne_timing_met = YES
+
+Extrapolation to the 8-butterfly array is NOT valid from this run:
+these are out-of-context syntheses of one unit, and the question the
+array raises -- routing pressure from replacing 48 hard DSP blocks
+with fabric -- only appears after place and route of the whole core.
+
+SCOPE 3  full core
+  job  t5_pmersenne_fullcore_nolc_340_20260909e
+  top  unified_pqc_timing_context
+  confirmed pseudo-Mersenne: synthesises mod_reduce_pmersenne via
+  rtl/variants/mod_mul_dualmod_p8_pmsub.sv
+  DSP48E2 = ?
+  CLB LUTs = ?
+
+WHAT IS MEASURED AND WHAT IS NOT
+  reducer DSP = 0          MEASURED (scope 1)
+  full core DSP = 35       MEASURED (scope 3)
+  8-BFU NTT DSP            MEASURED (scope 4, job m7_ntt_engine_ooc_dsp_20260910a).
+                           The engine was synthesised and implemented on its
+                           own, reg-bounded OOC, same part and target.
+                             pseudo-Mersenne  post-synth 24  post-route 24
+                             Barrett          post-synth 72  post-route 72
+                           Claim "24": CONFIRMED
+
+SCOPE 4  ntt_engine_cg_p8 standalone (8 butterflies + 8 twiddle ROMs +
+         coefficient banks + control), reg-bounded out-of-context
+  job  m7_ntt_engine_ooc_dsp_20260910a
+  top  ntt_engine_cg_p8_synth_wrap
+  see  ../ntt_engine_dsp/

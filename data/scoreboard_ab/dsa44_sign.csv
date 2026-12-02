@@ -1,0 +1,3 @@
+param_set,flow,arm,arm_description,job,total_cycles,bank_aux_union,all_external_union,any_engine_busy,engine_bankaux_overlap,engine_all_ext_overlap,buffers_checked,result
+ML-DSA-44,Sign,A,A: per-engine scoreboard (shipped),m3_sb_dsa44_sign_A_20260910a,137241,113292,113454,137238,113292,113454,91,PASS
+ML-DSA-44,Sign,B,B: GLOBAL_WAIT_BASELINE (no instruction issues while pending != 0),m3_sb_dsa44_sign_B_20260910a,137342,113292,113454,137339,113292,113454,91,PASS

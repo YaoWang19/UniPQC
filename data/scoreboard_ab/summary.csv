@@ -1,0 +1,7 @@
+param_set,flow,A_scoreboard_cycles,B_global_wait_cycles,delta_cycles,scoreboard_reduction_pct,buffers_checked,both_arms_pass_same_buffers
+ML-KEM-512,KeyGen,12845,12876,31,0.241,17,PASS
+ML-KEM-512,Encaps,19419,19454,35,0.180,29,PASS
+ML-KEM-512,Decaps,26274,26310,36,0.137,43,PASS
+ML-DSA-44,KeyGen,45150,45242,92,0.203,49,PASS
+ML-DSA-44,Sign,137241,137342,101,0.074,91,PASS
+ML-DSA-44,Verify,48428,48503,75,0.155,59,PASS

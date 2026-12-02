@@ -1,0 +1,17 @@
+ml_dsa_44: 10000 signatures over 1000 keys, all verified by PQClean
+  attempts mean 4.320  median 3  P95 12  P99 18  max 43
+  accepted at attempt 1: 23.1%   exactly 2: 18.0%
+  per-attempt outcome: z/r0 76.5%  ct0 0.00%  hint 0.36%  accept 23.1%
+  signatures needing a host restart (hint > omega): 153
+ml_dsa_65: 10000 signatures over 1000 keys, all verified by PQClean
+  attempts mean 5.189  median 4  P95 15  P99 22  max 45
+  accepted at attempt 1: 19.6%   exactly 2: 15.4%
+  per-attempt outcome: z/r0 80.7%  ct0 0.00%  hint 0.07%  accept 19.3%
+  signatures needing a host restart (hint > omega): 34
+ml_dsa_87: 10000 signatures over 1000 keys, all verified by PQClean
+  attempts mean 3.918  median 3  P95 11  P99 16  max 30
+  accepted at attempt 1: 25.3%   exactly 2: 19.1%
+  per-attempt outcome: z/r0 74.3%  ct0 0.00%  hint 0.18%  accept 25.5%
+  signatures needing a host restart (hint > omega): 68
+
+wrote E:\FPGA_Projects\KYBER_DSA\review_tests\sign_stats\sign_samples.csv and E:\FPGA_Projects\KYBER_DSA\review_tests\sign_stats\attempt_summary.csv (seed 20261201, message 32 bytes, empty context)

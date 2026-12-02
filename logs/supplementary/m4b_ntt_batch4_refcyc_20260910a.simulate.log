@@ -1,0 +1,66 @@
+Time resolution is 1 ps
+================================================================
+ ntt_engine_cg_p8 4-poly BATCH testbench (P0-3 validation)
+================================================================
+
+--- [A] Kyber 4-poly NTT vs. 4x single-poly reference ---
+    batch NTT cycles : 534 (expected ~504)
+    4x single-poly reference cycles : 792
+    BATCH4_CSV,534,792
+    Kyber-NTT-4p vs 4x1p: errors_this_test=0 errors_total=0
+
+--- [B] Dil 4-poly NTT vs. 4x single-poly reference ---
+    batch NTT cycles : 610 (expected ~575)
+    4x single-poly reference cycles : 904
+    BATCH4_CSV,610,904
+    Dil-NTT-4p vs 4x1p: errors_this_test=0 errors_total=0
+
+--- [C] Kyber 4-poly NTT->INTT roundtrip ---
+[155673000] ntt_engine: batch poly_last=3 ignored for kind 1 -- batch is only verified for NTT (job p274)
+    batch NTT cycles : 534
+    batch INTT cycles: 243 (expected ~645)
+FAIL Kyber-RT-4p p=0 i=0 batch=0000ab golden=0008a4
+FAIL Kyber-RT-4p p=0 i=1 batch=000caa golden=0008d6
+FAIL Kyber-RT-4p p=0 i=2 batch=0001cd golden=000532
+FAIL Kyber-RT-4p p=0 i=3 batch=000c3d golden=0006e7
+FAIL Kyber-RT-4p p=0 i=4 batch=000879 golden=0000c7
+FAIL Kyber-RT-4p p=0 i=5 batch=000615 golden=000aeb
+FAIL Kyber-RT-4p p=0 i=6 batch=0009fd golden=000062
+FAIL Kyber-RT-4p p=0 i=7 batch=0009a4 golden=00096c
+FAIL Kyber-RT-4p p=0 i=8 batch=000598 golden=000a9c
+FAIL Kyber-RT-4p p=0 i=9 batch=000ba4 golden=000970
+FAIL Kyber-RT-4p p=0 i=10 batch=0008e0 golden=000352
+FAIL Kyber-RT-4p p=0 i=11 batch=000190 golden=000b64
+FAIL Kyber-RT-4p p=0 i=12 batch=0004b8 golden=00075a
+FAIL Kyber-RT-4p p=0 i=13 batch=0005b6 golden=000790
+FAIL Kyber-RT-4p p=0 i=14 batch=000b0e golden=000bab
+FAIL Kyber-RT-4p p=0 i=15 batch=000aaa golden=0008d2
+FAIL Kyber-RT-4p p=0 i=16 batch=000433 golden=0007db
+FAIL Kyber-RT-4p p=0 i=17 batch=0006c7 golden=0005d8
+FAIL Kyber-RT-4p p=0 i=18 batch=000c14 golden=000b11
+    Kyber-RT-4p: errors_this_test=1023 errors_total=1023
+
+--- [D] Dil 4-poly NTT->INTT roundtrip ---
+[211228000] ntt_engine: batch poly_last=3 ignored for kind 1 -- batch is only verified for NTT (job p274)
+    batch NTT cycles : 610
+    batch INTT cycles: 271 (expected ~716)
+    Dil-RT-4p: errors_this_test=1024 errors_total=2047
+
+--- [E] Kyber 4-poly PWM vs. reference modmul ---
+[248468000] ntt_engine: batch poly_last=3 ignored for kind 2 -- batch is only verified for NTT (job p274)
+FAIL: timed out waiting for done_o (mode=0 kind=10 plast=3)
+    batch PWM cycles : 16001 (expected ~142)
+    Kyber-PWM-4p: errors_this_test=1022 errors_total=3070
+
+--- [F] Dil 4-poly PWM vs. reference modmul ---
+[364353000] ntt_engine: batch poly_last=3 ignored for kind 2 -- batch is only verified for NTT (job p274)
+FAIL: timed out waiting for done_o (mode=1 kind=10 plast=3)
+    batch PWM cycles : 16001 (expected ~142)
+    Dil-PWM-4p: errors_this_test=1024 errors_total=4095
+
+----------------------------------------------------------------
+  total checks  : 6144
+  errors        : 4095
+  RESULT: FAIL
+----------------------------------------------------------------
+$finish called at time : 459720 ns : File "E:/FPGA_Projects/KYBER_DSA/rtl/tb/ntt_engine_cg_p8_batch4_tb.sv" Line 450
